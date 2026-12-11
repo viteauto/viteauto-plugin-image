@@ -24,6 +24,6 @@ export default defineConfig({
 
 完整配置项、缓存机制与进阶用法见 [docs/configuration.md](docs/configuration.md)。
 
-## 维护者
+## 贡献者
 
 [科技酱](https://github.com/techjiang)
