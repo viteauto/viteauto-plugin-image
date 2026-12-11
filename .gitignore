@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.viteauto-image-cache.json
+.viteauto-image-cache/
+tests/.tmp/
+*.log

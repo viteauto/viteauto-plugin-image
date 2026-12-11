@@ -1,0 +1,80 @@
+{
+  "name": "viteauto-plugin-image",
+  "version": "1.0.0",
+  "author": {
+    "name": "科技酱",
+    "url": "https://github.com/techjiang"
+  },
+  "description": "Self-contained build-time image optimization for Vite: in-place compression, metadata stripping, and optional WebP/AVIF, srcset, LQIP and HTML rewriting.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/viteauto/viteauto-plugin-image.git"
+  },
+  "homepage": "https://github.com/viteauto/viteauto-plugin-image#readme",
+  "bugs": {
+    "url": "https://github.com/viteauto/viteauto-plugin-image/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "docs"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "pretest": "npm run build",
+    "test": "node --test tests/*.test.mjs",
+    "check": "npm run typecheck && npm test"
+  },
+  "peerDependencies": {
+    "sharp": ">=0.32.0",
+    "vite": ">=4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "sharp": {
+      "optional": true
+    }
+  },
+  "optionalDependencies": {
+    "sharp": ">=0.32.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "tsup": "^8.4.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "vite",
+    "vite-plugin",
+    "image",
+    "image-optimization",
+    "sharp",
+    "webp",
+    "avif",
+    "lqip",
+    "srcset"
+  ],
+  "license": "MIT"
+}
